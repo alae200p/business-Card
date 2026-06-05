@@ -1,0 +1,43 @@
+.body {
+    margin:20px;
+    
+
+}
+.avatar {
+    width :150px;
+
+}
+.card {
+    
+    width:500px;
+    margin: 0 auto;
+    padding: 20px;
+    display:flex;
+    justify-content: space-around;
+    background: rgb(221, 235, 248);
+    color: #251e44;
+    border-radius: 10px;
+    box-shadow: -26px 7px 27px 9px rgba(0, 0, 0, 0.21);
+
+}
+.border-blue {
+    border:1px solid rgb(73, 157, 202)
+}
+.card-info{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+.imag{
+    border-radius: 20px ;
+}
+@keyframes colorSwitch {
+  from { color:rgb(0, 0, 0) ; } 
+  to { color: rgb(2, 35, 198); }
+}
+
+.eml{
+    background: transparent; 
+    animation: colorSwitch 2s infinite alternate;
+    text-decoration: none; 
+    font-weight: bold;
+}
